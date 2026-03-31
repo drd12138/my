@@ -1,0 +1,5 @@
+{
+  "name": "互动控制台",
+  "description": "本地化管理角色卡、世界观设定，支持标签筛选、提示词拼接与三栏式沉浸创作工作台。",
+  "requestFramePermissions": []
+}
